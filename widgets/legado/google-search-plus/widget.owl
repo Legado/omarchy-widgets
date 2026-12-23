@@ -7,7 +7,7 @@ widget "google search plus" {
   minSize: 6x1
   padding: 6
 
-  meta { owl: 29; description: "Google search from your home screen: live suggestions, recent and trending searches, your apps, voice search, Lens and AI Mode."; version: "2.0.0"; license: "MIT"; category: "productivity" }
+  meta { owl: 29; description: "Google search done natively: live suggestions, recent and trending searches, your apps, voice search with song ID and Lens one tap away, and AI Mode. Speaks 19 languages."; version: "2.0.0"; license: "MIT"; category: "productivity" }
 
   strings {
     en { search: "Search Google"; recent: "Recent searches"; clearAll: "Clear"; trending: "Trending searches"; openLink: "Open"; listening: "Listening…"; images: "Images"; videos: "Videos"; news: "News"; maps: "Maps"; shopping: "Shopping"; ai: "AI Mode" }
